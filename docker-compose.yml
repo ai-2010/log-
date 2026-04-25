@@ -1,0 +1,21 @@
+version: '3.8'
+
+services:
+  app:
+    build: .
+    container_name: uzbek-fullstack-app
+    ports:
+      - "1008:1008"
+    environment:
+      - DATABASE_URL=file:/app/prisma/prod.db
+      - NEXTAUTH_SECRET=${NEXTAUTH_SECRET:-ultra-secret-key-for-development-minimum-32-characters}
+      - NEXTAUTH_URL=http://localhost:3000
+      - JWT_SECRET=${JWT_SECRET:-jwt-secret-key-for-development}
+      - NODE_ENV=production
+    restart: always
+    networks:
+      - app-network
+
+networks:
+  app-network:
+    driver: bridge

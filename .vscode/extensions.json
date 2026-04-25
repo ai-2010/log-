@@ -1,0 +1,16 @@
+{
+  "recommendations": [
+    "esbenp.prettier-vscode",
+    "dbaeumer.vscode-eslint",
+    "typescript-vue.vscode-typescript-vue",
+    "ms-vscode.vscode-typescript-next",
+    "prisma.prisma",
+    "bradlc.vscode-tailwindcss",
+    "formulahendry.auto-rename-tag",
+    "github.copilot",
+    "github.copilot-chat",
+    "es7-react-js-snippets",
+    "firefox-devtools.vscode-firefox-debug",
+    "thunder-client.thunder-client"
+  ]
+}
